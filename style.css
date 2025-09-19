@@ -4,8 +4,8 @@
     box-sizing: 0; 
 }
 .circulos {
-    width: 100vw;
-    height: 200px;
+    width: 100%;
+    height: 20vh;
     background-color: plum;
     display:flex;
     justify-content: right;
@@ -19,8 +19,8 @@
     box-shadow: 4px 4px 4px black;
 }
 .circulos2 {
-    width: 100vw;
-    height: 200px;
+    width: 100%;
+    height: 20vh;
     background-color: rgb(123, 209, 130);
     display:flex;
     justify-content: right;
@@ -34,8 +34,8 @@
     box-shadow: 4px 4px 4px black;
 }
 .circulos3 {
-    width: 100vw;
-    height: 200px;
+    width: 100%;
+    height: 20vh;
     background-color: rgb(213, 64, 81);
     display:flex;
     justify-content: center;
@@ -49,8 +49,8 @@
     box-shadow: 4px 4px 4px black;
 }
 .circulos4 {
-    width: 100vw;
-    height: 200px;
+    width: 100%;
+    height: 20vh;
     background-color: rgb(244, 244, 71);
     display:flex;
     justify-content: space-between;
@@ -64,8 +64,8 @@
     box-shadow: 4px 4px 4px black;
 }
 .circulos5 {
-    width: 100vw;
-    height: 200px;
+    width: 100%;
+    height: 20vh;
     background-color: rgb(105, 105, 215);
     display:flex;
     justify-content: space-evenly;
